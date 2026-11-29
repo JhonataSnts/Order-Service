@@ -1,58 +1,113 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Order Service
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+API Laravel de portfólio para criação de pedidos. O cliente informa os produtos e as quantidades. A API calcula os preços no servidor, grava o pedido em estado `draft` e enfileira uma notificação. Um worker simula a entrega atualizando o banco e registrando a conclusão no log.
 
-## About Laravel
+## Executar localmente
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Use PHP 8.4.1 ou superior compatível com o `composer.lock`, Composer 2 e as extensões PDO SQLite e SQLite3. Os comandos abaixo partem da raiz de um clone novo e funcionam com o SQLite e a fila `database` definidos no `.env.example`.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
-
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+```sh
+composer install
+php -r "file_exists('.env') || copy('.env.example', '.env');"
+php artisan key:generate
+php -r "file_exists('database/database.sqlite') || touch('database/database.sqlite');"
+php artisan migrate
+php artisan serve
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+A API fica em `http://127.0.0.1:8000`. Abra outro terminal para fazer os pedidos. Para acompanhar o primeiro job passo a passo, deixe o worker parado até a etapa de processamento. `GET /health` retorna `{"status":"ok"}`.
 
-## Contributing
+## Criar um pedido
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+`POST /api/orders` é público para a demonstração. Envie `Content-Type: application/json`. O campo `customer_id` representa um cliente externo e aceita um inteiro positivo. Envie pelo menos um item, com `product_id` do catálogo e `quantity` inteira positiva.
 
-## Code of Conduct
+| Produto | Preço unitário |
+| --- | ---: |
+| 101 | 150,00 |
+| 205 | 50,00 |
+| 310 | 80,00 |
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+No PowerShell:
 
-## Security Vulnerabilities
+```powershell
+$pedido = @{
+    customer_id = 1
+    items = @(
+        @{ product_id = 101; quantity = 2 }
+        @{ product_id = 205; quantity = 3 }
+        @{ product_id = 310; quantity = 1 }
+    )
+} | ConvertTo-Json -Depth 4
+Invoke-RestMethod -Method Post -Uri 'http://127.0.0.1:8000/api/orders' -ContentType 'application/json' -Body $pedido
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Em um shell com curl:
 
-## License
+```sh
+curl -i http://127.0.0.1:8000/api/orders \
+  -H 'Content-Type: application/json' \
+  -d '{"customer_id":1,"items":[{"product_id":101,"quantity":2},{"product_id":205,"quantity":3},{"product_id":310,"quantity":1}]}'
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+O exemplo soma **530,00**. Resposta HTTP `201` para o primeiro pedido em um banco novo:
+
+```json
+{"message":"Pedido criado com sucesso!","order_id":1}
+```
+
+O valor máximo do pedido é **99.999.999,99**. A API retorna `422` para dados inválidos. Por exemplo, enviar o produto `999` no primeiro item retorna:
+
+```json
+{
+  "message": "O produto com ID 999 não possui preço cadastrado.",
+  "errors": {
+    "items.0.product_id": ["O produto com ID 999 não possui preço cadastrado."]
+  }
+}
+```
+
+## Observar o processamento
+
+1. Após criar o pedido, abra `php artisan tinker` e consulte a notificação. Substitua `1` pelo `order_id` da resposta. O estado inicial é `pending`, com `sent_at` nulo.
+
+   ```php
+   App\Models\SentNotification::where('order_id', 1)->firstOrFail(['status', 'sent_at']);
+   ```
+
+2. Em outro terminal, consuma um job da fila.
+
+   ```sh
+   php artisan queue:work database --once
+   ```
+
+3. Repita a consulta no Tinker. A notificação agora tem estado `sent` e horário de processamento. Com o log padrão, `storage/logs/laravel.log` contém o ID do pedido e o ID da notificação. Para consumir continuamente, execute `php artisan queue:work database`.
+
+### Garantias e limites
+
+- **Criação e fila.** A demonstração usa `QUEUE_CONNECTION=database` e a mesma conexão SQL para pedidos e jobs. Pedido, itens, notificação e inserção na fila compartilham a transação. Uma falha no enfileiramento desfaz todas as gravações. Deixe `DB_QUEUE_CONNECTION` sem configuração ou use a conexão da aplicação. Com um backend de fila separado, o despacho ocorre após o commit e perde essa garantia de atomicidade.
+- **Reentrega.** Existe uma notificação por pedido. O worker atualiza seu estado e horário em uma única operação condicional e só registra sucesso quando essa operação altera a linha. Uma reentrega preserva o primeiro `sent_at`. O estado no banco confirma o processamento simulado. A gravação do log ocorre depois e uma interrupção nesse intervalo pode deixar o registro `sent` sem a mensagem de log.
+- **Repetição da requisição.** Cada POST válido cria outro pedido. A idempotência cobre a notificação associada ao mesmo pedido.
+- **Falhas.** O job admite três tentativas, com esperas de 10 e 30 segundos. Se as tentativas se esgotarem, a notificação fica `failed` e o Laravel registra a falha em `failed_jobs`. Após corrigir a causa, liste as falhas, use o UUID exibido e mantenha um worker ativo para consumir o job novamente.
+
+  ```sh
+  php artisan queue:failed
+  php artisan queue:retry UUID
+  ```
+
+## Testes
+
+```sh
+composer test
+```
+
+A suíte usa SQLite em memória. Os testes de pedidos cobrem o contrato HTTP, a persistência dos itens e o limite acumulado. Os testes de notificação usam a fila de banco para verificar rollback, consumo pelo worker, reentrega, backoff, falha definitiva e recuperação manual.
+
+## Organização do código
+
+| Componente | Responsabilidade |
+| --- | --- |
+| [StoreOrderRequest](app/Http/Requests/StoreOrderRequest.php) | Validar a estrutura da requisição. |
+| [OrderController](app/Http/Controllers/OrderController.php) | Receber o pedido e devolver o resultado HTTP. |
+| [CreateOrderService](app/Services/CreateOrderService.php) | Calcular valores em centavos, gravar o pedido e despachar a notificação. |
+| [SendOrderNotification](app/Jobs/SendOrderNotification.php) | Processar a notificação e registrar seu estado final. |
+| [Migrations](database/migrations) | Definir o esquema, as chaves estrangeiras e a unicidade da notificação por pedido. |
