@@ -2,6 +2,7 @@
 
 namespace App\Jobs;
 
+use Illuminate\Support\Facades\DB;
 use App\Models\SentNotification;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Queue\Queueable;
@@ -20,17 +21,36 @@ class SendOrderNotification implements ShouldQueue
 
     public function handle(): void
     {
-        $updated = $this->notification->newQuery()
-            ->whereKey($this->notification->getKey())
-            ->whereIn('status', ['pending', 'failed'])
-            ->update(['status' => 'sent', 'sent_at' => now()]);
+        $processed = DB::transaction(function (): bool {
+            $notification = SentNotification::query()
+                ->whereKey($this->notification->getKey())
+                ->lockForUpdate()
+                ->firstOrFail();
 
-        if ($updated === 1) {
-            Log::info('Notificação do pedido processada com sucesso.', [
-                'notification_id' => $this->notification->getKey(),
-                'order_id' => $this->notification->order_id,
+            Log::info('LOCK LAB - bloqueio adquirido', [
+                'pid' => getmypid(),
+                'notification_id' => $notification->id,
+                'status' => $notification->status,
             ]);
-        }
+
+            if ($notification->status === 'sent') {
+                return false;
+            }
+
+            // Apenas para simular uma operação demorada
+            sleep(10);
+
+            $notification->status = 'sent';
+            $notification->sent_at = now();
+            $notification->save();
+
+            return true;
+        });
+
+        Log::info('LOCK LAB - resultado', [
+            'pid' => getmypid(),
+            'processed' => $processed,
+        ]);
     }
 
     public function failed(?Throwable $exception): void
