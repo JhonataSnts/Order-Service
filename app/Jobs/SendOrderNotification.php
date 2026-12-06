@@ -5,6 +5,7 @@ namespace App\Jobs;
 use App\Models\SentNotification;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Queue\Queueable;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use Throwable;
 
@@ -20,15 +21,44 @@ class SendOrderNotification implements ShouldQueue
 
     public function handle(): void
     {
-        $updated = $this->notification->newQuery()
-            ->whereKey($this->notification->getKey())
+        $notification = SentNotification::query()
+            ->findOrFail($this->notification->getKey());
+
+        $version = (int) $notification->version;
+
+        Log::info('OPTIMISTIC LAB - leitura realizada', [
+            'pid' => getmypid(),
+            'notification_id' => $notification->id,
+            'status' => $notification->status,
+            'version' => $version,
+        ]);
+
+        if (!in_array($notification->status, ['pending', 'failed'], true)) {
+            return;
+        }
+
+        sleep(10);
+
+        $updated = SentNotification::query()
+            ->whereKey($notification->getKey())
+            ->where('version', $version)
             ->whereIn('status', ['pending', 'failed'])
-            ->update(['status' => 'sent', 'sent_at' => now()]);
+            ->update([
+                'status' => 'sent',
+                'sent_at' => now(),
+                'version' => DB::raw('version + 1'),
+            ]);
+
+        Log::info('OPTIMISTIC LAB - resultado', [
+            'pid' => getmypid(),
+            'notification_id' => $notification->id,
+            'expected_version' => $version,
+            'updated_rows' => $updated,
+        ]);
 
         if ($updated === 1) {
-            Log::info('Notificação do pedido processada com sucesso.', [
-                'notification_id' => $this->notification->getKey(),
-                'order_id' => $this->notification->order_id,
+            Log::info('Notificação processada com sucesso.', [
+                'notification_id' => $notification->id,
             ]);
         }
     }
