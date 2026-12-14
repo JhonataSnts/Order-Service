@@ -3,9 +3,12 @@
 namespace App\Jobs;
 
 use App\Models\SentNotification;
+use App\Services\Notifications\DeliveryAttempt;
+use App\Services\Notifications\NotificationSendingStrategy;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Queue\Queueable;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Str;
 use Throwable;
 
 class SendOrderNotification implements ShouldQueue
@@ -20,15 +23,20 @@ class SendOrderNotification implements ShouldQueue
 
     public function handle(): void
     {
-        $updated = $this->notification->newQuery()
-            ->whereKey($this->notification->getKey())
-            ->whereIn('status', ['pending', 'failed'])
-            ->update(['status' => 'sent', 'sent_at' => now()]);
+        $strategy = app(NotificationSendingStrategy::class);
 
-        if ($updated === 1) {
+        $sent = $strategy->send($this->notification->getKey(), new DeliveryAttempt(
+            // Sem job de fila (handle() chamado direto), cada chamada conta
+            // como um job distinto.
+            jobUuid: $this->job?->uuid() ?? (string) Str::uuid(),
+            attempt: $this->attempts(),
+        ));
+
+        if ($sent) {
             Log::info('Notificação do pedido processada com sucesso.', [
                 'notification_id' => $this->notification->getKey(),
                 'order_id' => $this->notification->order_id,
+                'strategy' => $strategy->name(),
             ]);
         }
     }

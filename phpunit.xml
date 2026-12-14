@@ -26,6 +26,16 @@
         <env name="DB_CONNECTION" value="sqlite"/>
         <env name="DB_DATABASE" value=":memory:"/>
         <env name="DB_URL" value=""/>
+        <!--
+            Configuração do Experimento #006 fixada para a suíte.
+            <server>, e não <env force>: o Laravel lê $_SERVER antes de $_ENV
+            e getenv(), e é em $_SERVER que ficam as variáveis exportadas no
+            shell. Assim nem o .env local nem o shell mudam a estratégia nos testes.
+        -->
+        <server name="NOTIFICATION_STRATEGY" value="claim_then_send"/>
+        <server name="LAB_LATENCY_MIN_MS" value="0"/>
+        <server name="LAB_LATENCY_MAX_MS" value="0"/>
+        <server name="LAB_RUN_ID" value="testing"/>
         <env name="MAIL_MAILER" value="array"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
         <env name="SESSION_DRIVER" value="array"/>
