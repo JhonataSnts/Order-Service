@@ -188,11 +188,14 @@ class LabCommandsTest extends TestCase
 
     public function test_report_counts_duplicates_by_cause_overlaps_and_lost_sends(): void
     {
-        [$race, $retry, $single, $lost] = $this->finishedRoundWith(4);
+        [$race, $retry, $single, $lost, $secondWindow] = $this->finishedRoundWith(5);
 
         // Race: dois jobs distintos, envios sobrepostos em workers diferentes.
         NotificationDelivery::create($this->delivery($race, 'job-1', '10:00:00.000000', '10:00:00.200000', pid: 101));
         NotificationDelivery::create($this->delivery($race, 'job-2', '10:00:00.150000', '10:00:00.350000', pid: 102));
+        // Segunda janela da versão B: jobs distintos, sem sobreposição, 0,4 ms de intervalo.
+        NotificationDelivery::create($this->delivery($secondWindow, 'job-5', '10:00:03.000000', '10:00:03.200000', pid: 101));
+        NotificationDelivery::create($this->delivery($secondWindow, 'job-6', '10:00:03.200400', '10:00:03.400000', pid: 102));
         // Retry: o mesmo job enviou duas vezes, sem sobreposição.
         NotificationDelivery::create($this->delivery($retry, 'job-3', '10:00:01.000000', '10:00:01.100000', attempt: 1));
         NotificationDelivery::create($this->delivery($retry, 'job-3', '10:01:31.000000', '10:01:31.250000', attempt: 2));
@@ -204,10 +207,25 @@ class LabCommandsTest extends TestCase
         $this->assertSame(0, $exitCode);
         $this->assertTrue($output['passed']);
         $report = $output['report'];
-        $this->assertSame(5, $report['deliveries']['total']);
-        $this->assertSame(['notifications' => 2, 'extra_sends' => 2, 'max_sends_per_notification' => 2,
-            'from_distinct_jobs' => 1, 'from_retry_only' => 1, 'overlapping_pairs' => 1,
+        $this->assertSame(7, $report['deliveries']['total']);
+        $this->assertSame(['notifications' => 3, 'extra_sends' => 3, 'max_sends_per_notification' => 2,
+            'from_distinct_jobs' => 2, 'from_retry_only' => 1, 'overlapping_pairs' => 1,
             'overlapping_pairs_across_workers' => 1], $report['duplicates']);
+
+        // A sobreposição só enxerga a race da primeira janela; o intervalo
+        // entre envios consecutivos mostra também a da segunda.
+        $consecutive = $report['consecutive_sends'];
+        $this->assertSame(2, $consecutive['distinct_job_pairs']);
+        $this->assertSame(['overlap' => 1, '0-1ms' => 1, '1-10ms' => 0, '10-100ms' => 0, '100ms-1s' => 0, '1s+' => 0],
+            $consecutive['distinct_job_pairs_by_gap']);
+        $this->assertSame(1, $consecutive['same_job_pairs']);
+        $gaps = collect($consecutive['pairs'])->mapWithKeys(fn (array $pair): array => [$pair['notification_id'] => $pair]);
+        $this->assertEquals(-50.0, $gaps[$race]['gap_ms']);
+        $this->assertEquals(0.4, $gaps[$secondWindow]['gap_ms']);
+        $this->assertFalse($gaps[$secondWindow]['same_worker']);
+        $this->assertEquals(89900.0, $gaps[$retry]['gap_ms']);
+        $this->assertTrue($gaps[$retry]['same_job']);
+        $this->assertSame([1, 2], [$gaps[$retry]['first']['attempt'], $gaps[$retry]['second']['attempt']]);
         $this->assertSame(1, $report['notifications']['sent_without_delivery']);
         $this->assertSame('2026-12-14 10:00:00.000000', $report['timing']['first_started_at']);
         $this->assertSame('2026-12-14 10:01:31.250000', $report['timing']['last_finished_at']);

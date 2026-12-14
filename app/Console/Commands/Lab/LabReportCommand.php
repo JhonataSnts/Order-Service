@@ -5,6 +5,7 @@ namespace App\Console\Commands\Lab;
 use Illuminate\Console\Command;
 use Illuminate\Database\Query\JoinClause;
 use Illuminate\Support\Carbon;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
 /**
@@ -25,6 +26,18 @@ class LabReportCommand extends Command
         {--json : Imprime só o JSON, para arquivar}';
 
     protected $description = 'Experimento #006: duplicatas, sobreposições, tempo e conferência de uma rodada';
+
+    /**
+     * Faixas do intervalo entre envios consecutivos: limite superior exclusivo, em ms.
+     */
+    private const GAP_BUCKETS = [
+        'overlap' => 0,
+        '0-1ms' => 1,
+        '1-10ms' => 10,
+        '10-100ms' => 100,
+        '100ms-1s' => 1000,
+        '1s+' => PHP_INT_MAX,
+    ];
 
     public function handle(): int
     {
@@ -87,6 +100,11 @@ class LabReportCommand extends Command
 
         $currentNotificationIds = DB::table('sent_notifications')->select('id');
 
+        $consecutive = $this->consecutiveSends($deliveries()
+            ->whereIn('notification_id', $duplicated->pluck('notification_id'))
+            ->orderBy('notification_id')->orderBy('started_at')->orderBy('id')
+            ->get(['notification_id', 'job_uuid', 'attempt', 'worker_pid', 'started_at', 'finished_at']));
+
         return [
             'run_id' => $run,
             'database' => DB::connection()->getDatabaseName(),
@@ -118,6 +136,7 @@ class LabReportCommand extends Command
                 'overlapping_pairs' => (int) $overlaps->pairs,
                 'overlapping_pairs_across_workers' => (int) $overlaps->cross_worker_pairs,
             ],
+            'consecutive_sends' => $consecutive,
             'timing' => [
                 'first_started_at' => $window->first_started,
                 'last_finished_at' => $window->last_finished,
@@ -178,6 +197,71 @@ class LabReportCommand extends Command
         ];
     }
 
+    /**
+     * Intervalo entre envios consecutivos da mesma notificação:
+     * started_at do seguinte menos finished_at do anterior.
+     *
+     * Negativo: os envios se sobrepuseram (a leitura caiu durante o envio).
+     * Zero ou positivo: um começou depois do outro terminar. Na versão B, isso
+     * é compatível com a segunda janela (entre o registro do envio e o UPDATE),
+     * que a métrica de sobreposição não enxerga. O relatório não decide a
+     * causa: mostra a distribuição e, no JSON, cada par com PIDs e tentativas.
+     *
+     * @param  Collection<int, object>  $rows  envios das notificações duplicadas
+     * @return array<string, mixed>
+     */
+    private function consecutiveSends(Collection $rows): array
+    {
+        $buckets = array_fill_keys(array_keys(self::GAP_BUCKETS), 0);
+        $pairs = [];
+
+        foreach ($rows->groupBy('notification_id') as $sends) {
+            $sends = $sends->values();
+
+            for ($i = 1; $i < $sends->count(); $i++) {
+                [$first, $second] = [$sends[$i - 1], $sends[$i]];
+                $gapMs = round(
+                    Carbon::parse($first->finished_at)->diffInMicroseconds(Carbon::parse($second->started_at), false) / 1000,
+                    3,
+                );
+                $sameJob = $first->job_uuid === $second->job_uuid;
+
+                $pairs[] = [
+                    'notification_id' => (int) $first->notification_id,
+                    'gap_ms' => $gapMs,
+                    'same_job' => $sameJob,
+                    'same_worker' => (int) $first->worker_pid === (int) $second->worker_pid,
+                    'first' => ['job_uuid' => $first->job_uuid, 'attempt' => (int) $first->attempt, 'worker_pid' => (int) $first->worker_pid],
+                    'second' => ['job_uuid' => $second->job_uuid, 'attempt' => (int) $second->attempt, 'worker_pid' => (int) $second->worker_pid],
+                ];
+
+                if (! $sameJob) {
+                    $buckets[$this->gapBucket($gapMs)]++;
+                }
+            }
+        }
+
+        $sameJobPairs = count(array_filter($pairs, fn (array $pair): bool => $pair['same_job']));
+
+        return [
+            'distinct_job_pairs' => count($pairs) - $sameJobPairs,
+            'distinct_job_pairs_by_gap' => $buckets,
+            'same_job_pairs' => $sameJobPairs,
+            'pairs' => $pairs,
+        ];
+    }
+
+    private function gapBucket(float $gapMs): string
+    {
+        foreach (self::GAP_BUCKETS as $bucket => $upperBoundMs) {
+            if ($gapMs < $upperBoundMs) {
+                return $bucket;
+            }
+        }
+
+        return array_key_last(self::GAP_BUCKETS);
+    }
+
     private function durationMs(?string $start, ?string $end): ?float
     {
         if ($start === null || $end === null) {
@@ -211,6 +295,11 @@ class LabReportCommand extends Command
             ['  só por retry do mesmo job', $report['duplicates']['from_retry_only']],
             ['Pares de envios sobrepostos', $report['duplicates']['overlapping_pairs']],
             ['  entre workers diferentes', $report['duplicates']['overlapping_pairs_across_workers']],
+            ['Envios consecutivos de jobs distintos', $report['consecutive_sends']['distinct_job_pairs']],
+            ...collect($report['consecutive_sends']['distinct_job_pairs_by_gap'])
+                ->map(fn (int $count, string $bucket): array => ["  intervalo {$bucket}", $count])
+                ->values()->all(),
+            ['Envios consecutivos do mesmo job (retry)', $report['consecutive_sends']['same_job_pairs']],
             ['Primeiro início', $report['timing']['first_started_at'] ?? '-'],
             ['Último fim', $report['timing']['last_finished_at'] ?? '-'],
             ['Duração (ms)', $report['timing']['duration_ms'] ?? '-'],
