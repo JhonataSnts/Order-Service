@@ -113,6 +113,35 @@ class LabCommandsTest extends TestCase
         Http::assertSentCount(1);
     }
 
+    public function test_prepare_detects_a_web_server_writing_to_another_database(): void
+    {
+        // O servidor responde 201, mas grava em outro banco: nada chega aqui.
+        Http::fake(['*/api/orders' => Http::response(['order_id' => 1], 201)]);
+
+        $this->prepareRun()
+            ->expectsOutputToContain('O servidor web provavelmente usa outro banco')
+            ->assertFailed();
+
+        Http::assertSentCount(1);
+    }
+
+    public function test_prepare_detects_a_web_server_using_another_queue(): void
+    {
+        // Mesmo banco, mas a fila do servidor não é a database deste banco.
+        Http::fake(['*/api/orders' => function (Request $request) {
+            $order = app(CreateOrderService::class)->create($request->data());
+            DB::table('jobs')->delete();
+
+            return Http::response(['order_id' => $order->id], 201);
+        }]);
+
+        $this->prepareRun()
+            ->expectsOutputToContain('outra QUEUE_CONNECTION')
+            ->assertFailed();
+
+        Http::assertSentCount(1);
+    }
+
     // lab:reset
 
     public function test_reset_clears_the_round_but_keeps_deliveries_and_ids_keep_growing(): void

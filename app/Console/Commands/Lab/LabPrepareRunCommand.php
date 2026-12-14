@@ -95,7 +95,23 @@ class LabPrepareRunCommand extends Command
                 return self::FAILURE;
             }
 
-            $notification = SentNotification::where('order_id', $response->json('order_id'))->sole();
+            $notification = SentNotification::where('order_id', $response->json('order_id'))->first();
+
+            if ($i === 1 && ($problem = $this->serverMismatch($notification, $response->json('order_id'), $url)) !== null) {
+                $this->components->error($problem);
+
+                return self::FAILURE;
+            }
+
+            if ($notification === null) {
+                $this->components->error(
+                    "Pedido {$i}: a API respondeu order_id {$response->json('order_id')}, sem notificação no banco "
+                    .DB::connection()->getDatabaseName().'. Rode lab:reset e investigue.'
+                );
+
+                return self::FAILURE;
+            }
+
             $notifications[] = $notification;
 
             if ($spacing === LabQueue::ADJACENT) {
@@ -169,6 +185,32 @@ class LabPrepareRunCommand extends Command
         }
 
         return $problems;
+    }
+
+    /**
+     * O servidor HTTP e este comando precisam usar o mesmo banco e a mesma
+     * fila. Como a preparação exige um banco limpo, o primeiro pedido só pode
+     * estar aqui se foi o servidor que o gravou aqui. Também não pode haver
+     * mais de um pedido nem job além do original.
+     */
+    private function serverMismatch(?SentNotification $notification, mixed $orderId, string $url): ?string
+    {
+        $database = DB::connection()->getDatabaseName();
+
+        if ($notification === null || DB::table('orders')->count() !== 1) {
+            return "A API em {$url} criou o pedido {$orderId}, mas o banco deste comando ({$database}) "
+                .'tem '.DB::table('orders')->count().' pedido(s) e nenhuma notificação correspondente. '
+                .'O servidor web provavelmente usa outro banco: ele precisa ler o mesmo arquivo de ambiente '
+                .'deste comando. Rode lab:reset e confira o servidor antes de tentar de novo.';
+        }
+
+        if (($jobs = DB::table('jobs')->count()) !== 1) {
+            return "O pedido {$orderId} está no banco {$database}, mas a fila deste banco tem {$jobs} job(s) "
+                .'em vez do job original. O servidor web provavelmente usa outra QUEUE_CONNECTION '
+                .'(por exemplo sync, que executa o job durante a requisição). Rode lab:reset e confira.';
+        }
+
+        return null;
     }
 
     private function enqueueCopies(SentNotification $notification, int $copies): void
