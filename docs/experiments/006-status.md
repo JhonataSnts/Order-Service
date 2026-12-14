@@ -4,6 +4,29 @@ Arquivo de trabalho para retomar o experimento. Não é o documento final do #00
 
 Última atualização: 14/12/2026.
 
+## Linha de chegada do projeto
+
+O Order Service termina em três entregas. Depois delas, o projeto está concluído: um README com o mapa dos experimentos fecha o repositório. Voltar a ele depois é escolha, não obrigação.
+
+| # | Entrega | O que demonstra |
+|---|---|---|
+| 1 | **#006 completo:** 3 rodadas locais, 7 na EC2, documento final e post 1 | Race condition real, sem `sleep`, medida |
+| 2 | **Post 2:** `kill -9` durante o envio na versão C | At-most-once contra at-least-once: o custo da solução |
+| 3 | **Notification Service mínimo:** chave de idempotência, timeout, retry e DLQ | Idempotência entre sistemas e falhas de comunicação |
+
+A entrega 3 só começa com o escopo fechado e escrito.
+
+**"Real o suficiente":** EC2, HTTP real, workers concorrentes, MySQL real e medição com microssegundos. O objetivo não é chegar o mais perto possível da produção, e sim perto o bastante para que os resultados signifiquem algo.
+
+**Fora do escopo, de propósito:**
+- mais de uma EC2 ou load balancer;
+- Redis Cluster ou failover;
+- Kafka ou RabbitMQ (a fila `database` basta);
+- Kubernetes ou contêineres;
+- stack de observabilidade (Prometheus, Grafana e similares).
+
+**Sugestão em aberto, não decidida:** publicar um post sobre um experimento já concluído (por exemplo, o #004: "detectar um conflito não é resolvê-lo") enquanto o #006 termina.
+
 ## 1. Decisões em vigor
 
 - **Instrumento congelado.** Não adicionar funcionalidades. Só executar e corrigir o que quebrar.
