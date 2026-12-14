@@ -285,10 +285,14 @@ class LabCommandsTest extends TestCase
 
     public function test_report_renders_a_table_without_json(): void
     {
-        [$id] = $this->finishedRoundWith(1);
-        NotificationDelivery::create($this->delivery($id, 'job-1', '10:00:00.000000', '10:00:00.100000'));
+        [$a, $b, $c] = $this->finishedRoundWith(3);
+        NotificationDelivery::create([...$this->delivery($a, 'job-1', '10:00:00.000000', '10:00:00.100000'), 'latency_ms' => 100]);
+        NotificationDelivery::create([...$this->delivery($b, 'job-2', '10:00:00.000000', '10:00:00.200000'), 'latency_ms' => 120]);
+        NotificationDelivery::create([...$this->delivery($c, 'job-3', '10:00:00.000000', '10:00:00.300000'), 'latency_ms' => 380]);
 
+        // Média (200) diferente do máximo (380): a ordem dos valores precisa seguir o rótulo.
         $this->artisan('lab:report', ['--run' => self::RUN, '--strategy' => ClaimThenSend::NAME])
+            ->expectsOutputToContain('100 / 200 / 380')
             ->expectsOutputToContain('Notificações duplicadas')
             ->expectsOutputToContain('Conferência OK')
             ->assertSuccessful();

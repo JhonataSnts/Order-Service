@@ -303,7 +303,10 @@ class LabReportCommand extends Command
             ['Primeiro início', $report['timing']['first_started_at'] ?? '-'],
             ['Último fim', $report['timing']['last_finished_at'] ?? '-'],
             ['Duração (ms)', $report['timing']['duration_ms'] ?? '-'],
-            ['Latência min/média/max (ms)', implode(' / ', array_map(fn ($v) => $v ?? '-', $report['timing']['latency_ms']))],
+            ['Latência min/média/max (ms)', implode(' / ', array_map(
+                fn ($value) => $value ?? '-',
+                [$report['timing']['latency_ms']['min'], $report['timing']['latency_ms']['avg'], $report['timing']['latency_ms']['max']],
+            ))],
         ]);
 
         $this->newLine();
