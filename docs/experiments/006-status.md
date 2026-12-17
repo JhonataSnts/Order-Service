@@ -2,7 +2,7 @@
 
 Arquivo de trabalho para retomar o experimento. Não é o documento final do #006.
 
-Última atualização: 16/12/2026.
+Última atualização: 17/12/2026.
 
 ## Linha de chegada do projeto
 
@@ -68,14 +68,31 @@ php.exe artisan queue:work --env=lab006 --stop-when-empty & php.exe artisan queu
 php artisan lab:report --env=lab006 --run=<RUN> --strategy=<ESTRATEGIA>
 ```
 
-### EC2
+### EC2 (configurada em 16–17/12)
 
-Mesmo fluxo, com três diferenças:
-- um único `.env`;
-- `php artisan config:cache` depois de editar o `.env`;
-- os 4 workers gerenciados pelo Supervisor (ainda a configurar, no passo 6).
+Estado da EC2: branch `lab/realistic-race` (commit `3f222fb`), migration de `notification_deliveries` aplicada (`datetime(6)` confirmado no SQL), backup do `.env` original em `.env.backup`, sem `composer install` (nenhuma dependência mudou).
 
-O `lab:report` deve ser salvo com `--json` para arquivamento.
+Variáveis acrescentadas ao `.env`: `NOTIFICATION_STRATEGY`, `LAB_RUN_ID`, `LAB_LATENCY_MIN_MS=100`, `LAB_LATENCY_MAX_MS=300`.
+
+Convenção de `run_id`: `006-ec2-pilot-B-adjacent` para o piloto; `006-ec2-<B|C>-<adjacent|spread>-r<N>` para as rodadas oficiais.
+
+Supervisor 4.2.5, arquivo `/etc/supervisor/conf.d/order-lab-worker.conf`: 4 processos `order-lab-worker_00..03`, `queue:work database --stop-when-empty`, `user=ubuntu`, `autostart=false`, `autorestart=unexpected`, `exitcodes=0`, `startsecs=0`, saída em `storage/logs/lab-worker.log` (10 MB × 3). Ao fim de cada rodada, os workers ficam `EXITED`.
+
+```bash
+# editar NOTIFICATION_STRATEGY e LAB_RUN_ID no .env
+php artisan config:cache
+php artisan lab:reset            # responder Yes (produção)
+php artisan lab:prepare-run --run=<RUN> --strategy=<ESTRATEGIA> --spacing=<adjacent|spread> --orders=<N> --url=http://127.0.0.1
+vmstat 1 <SEGUNDOS> > storage/logs/<RUN>.vmstat.log &
+sudo supervisorctl start 'order-lab-worker:*'
+sudo supervisorctl status; grep -c ' DONE' storage/logs/lab-worker.log; grep -c ' FAIL' storage/logs/lab-worker.log
+php artisan lab:report --run=<RUN> --strategy=<ESTRATEGIA>
+php artisan lab:report --run=<RUN> --strategy=<ESTRATEGIA> --json > storage/logs/<RUN>.report.json; echo "exit=$?"
+```
+
+O `lab-worker.log` acumula entre rodadas: anotar a contagem de `DONE` antes de cada rodada, ou esvaziar o arquivo com `: > storage/logs/lab-worker.log`.
+
+Linha de base de memória (16/12, antes do Supervisor e dos workers): 1905 MiB no total, 767 MiB em uso, 1138 MiB disponíveis, swap 0 de 1023 MiB.
 
 ## 4. Regras aprendidas
 
@@ -85,6 +102,9 @@ O `lab:report` deve ser salvo com `--json` para arquivamento.
 - **Ao trocar a estratégia ou o `run_id`, reiniciar os workers.** Eles leem a configuração só ao iniciar.
 - **Rodar o `lab:report` antes do `lab:reset`.** O reset apaga as notificações da rodada. Os envios ficam.
 - **A rodada só vale se "Workers distintos (PID)" for maior que 1 e a conferência fechar.**
+- **Na EC2, não apagar o `laravel.log`.** O arquivo é `ubuntu:www-data` 664. Se for recriado pelo `www-data`, os workers (`ubuntu`) perdem a escrita e cada job falha ao logar. Para limpar: `: > storage/logs/laravel.log`.
+- **No `--pretend` e no `lab:reset` em produção, o Laravel pede confirmação com `No` pré-selecionado.** Escolher `Yes` com a seta. Não criar o hábito de usar `--force` em migrations.
+- **Limitação para o post 2:** com `--stop-when-empty`, um worker reiniciado após `kill -9` encontra o job morto ainda reservado (por 90 s), considera a fila vazia e encerra. Ninguém processa a reentrega. O post 2 vai precisar de workers contínuos.
 
 ## 5. Resultados locais até agora
 
@@ -98,5 +118,11 @@ O `lab:report` deve ser salvo com `--json` para arquivamento.
 
 ## 6. Onde paramos
 
-- **Agora:** passo 6, levar a branch `lab/realistic-race` para a EC2: publicar a branch, fazer o checkout na EC2, rodar a migration de `notification_deliveries`, configurar as variáveis do lab no `.env` e o Supervisor.
-- **Depois:** passo 7, piloto B juntas com 10 pedidos. Em seguida, as 7 rodadas oficiais.
+- **Passo 6 concluído** (EC2 configurada, ver seção 3).
+- **Passo 7 em andamento: piloto `006-ec2-pilot-B-adjacent`** (B juntas, 10 pedidos, 4 workers).
+  - `lab:reset` apagou o pedido da validação de 13/12.
+  - `lab:prepare-run`: 30 jobs, `adjacent`, fila começando em `2, 2, 2, 3, 3, 3…`. Isso confirma que o `DELETE` preservou o `AUTO_INCREMENT` e que o Nginx com PHP-FPM gravou no mesmo banco e na mesma fila.
+  - Workers rodaram: 4 × `EXITED`, 30 `DONE`, 0 `FAIL`. `vmstat` salvo em `storage/logs/006-ec2-pilot-B-adjacent.vmstat.log`.
+  - **Falta:** rodar o `lab:report` (tabela e `--json`) e conferir os critérios do piloto: "Workers distintos" > 1, conferência OK e pelo menos uma duplicata. Os números do piloto não entram nos resultados.
+  - Previsão do usuário: ainda não registrada. O raciocínio da notificação 2 (3 workers leem `pending` juntos e os 3 enviam) já foi explicado; a notificação 3 ficou como exercício.
+- **Depois:** as 7 rodadas oficiais com 200 pedidos (seção 1). Antes delas, decidir a duração do `vmstat` e anotar o `CPUCreditBalance`.
