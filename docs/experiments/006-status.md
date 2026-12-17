@@ -2,7 +2,7 @@
 
 Arquivo de trabalho para retomar o experimento. Não é o documento final do #006.
 
-Última atualização: 14/12/2026.
+Última atualização: 16/12/2026.
 
 ## Linha de chegada do projeto
 
@@ -35,7 +35,9 @@ A entrega 3 só começa com o escopo fechado e escrito.
   - C juntas × 3
   - B espalhadas × 1
   - Latência 0 fica para depois.
-- **Teste local:** C juntas, B juntas e B espalhadas, com 10 pedidos e 2 workers. Serve para validar o procedimento. **Os números locais não entram nos resultados.**
+- **Teste local encerrado (16/12) só com C juntas.** As rodadas locais B juntas e B espalhadas foram canceladas: a rodada C já validou o caminho principal (servidor, banco, fila, workers concorrentes, relatório e microssegundos no MySQL). **Os números locais não entram nos resultados.**
+- **Piloto na EC2 (passo 7):** B juntas, 10 pedidos. Valida a versão B com workers reais e as métricas de duplicata antes das 7 rodadas oficiais. **Os números do piloto não entram nos resultados.**
+- **Risco aceito:** a distância "espalhadas" não passa por nenhuma rodada de validação. A primeira execução real dela é a rodada oficial B espalhadas. Se falhar, essa rodada é refeita.
 
 ## 2. Commits da branch `lab/realistic-race`
 
@@ -96,5 +98,5 @@ O `lab:report` deve ser salvo com `--json` para arquivamento.
 
 ## 6. Onde paramos
 
-- **Próxima:** rodada local `006-local-B-adjacent-r1` (banco `order_service_lab_006`, servidor em `127.0.0.1:8006`). O `.env.lab006` precisa de `NOTIFICATION_STRATEGY=read_then_write` e `LAB_RUN_ID=006-local-B-adjacent-r1`.
-- **Depois:** rodada local B espalhadas e, em seguida, levar a branch para a EC2 (passo 6).
+- **Agora:** passo 6, levar a branch `lab/realistic-race` para a EC2: publicar a branch, fazer o checkout na EC2, rodar a migration de `notification_deliveries`, configurar as variáveis do lab no `.env` e o Supervisor.
+- **Depois:** passo 7, piloto B juntas com 10 pedidos. Em seguida, as 7 rodadas oficiais.
