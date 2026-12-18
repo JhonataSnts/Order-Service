@@ -27,3 +27,6 @@ Homestead.yaml
 Thumbs.db
 .env.race
 .env.lab*
+
+# Experimento #006: dados brutos das rodadas (sem segredos), versionados de propósito
+!docs/experiments/006-data/*.log

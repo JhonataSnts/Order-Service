@@ -1,0 +1,359 @@
+{
+    "report": {
+        "run_id": "006-ec2-pilot-B-adjacent",
+        "database": "order_service",
+        "deliveries": {
+            "total": 27,
+            "strategies": [
+                "read_then_write"
+            ],
+            "workers": 4
+        },
+        "notifications": {
+            "total": 10,
+            "by_status": {
+                "sent": 10
+            },
+            "with_delivery": 10,
+            "sent_without_delivery": 0
+        },
+        "duplicates": {
+            "notifications": 9,
+            "extra_sends": 17,
+            "max_sends_per_notification": 3,
+            "from_distinct_jobs": 9,
+            "from_retry_only": 0,
+            "overlapping_pairs": 24,
+            "overlapping_pairs_across_workers": 24
+        },
+        "consecutive_sends": {
+            "distinct_job_pairs": 17,
+            "distinct_job_pairs_by_gap": {
+                "overlap": 16,
+                "0-1ms": 0,
+                "1-10ms": 0,
+                "10-100ms": 1,
+                "100ms-1s": 0,
+                "1s+": 0
+            },
+            "same_job_pairs": 0,
+            "pairs": [
+                {
+                    "notification_id": 2,
+                    "gap_ms": -143.047,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "e429a2fd-9815-4b02-bf72-0c53964c6a9c",
+                        "attempt": 1,
+                        "worker_pid": 2538
+                    },
+                    "second": {
+                        "job_uuid": "f12d95b4-ac1d-4fcd-90d2-59c723928979",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    }
+                },
+                {
+                    "notification_id": 2,
+                    "gap_ms": -132.803,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "f12d95b4-ac1d-4fcd-90d2-59c723928979",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    },
+                    "second": {
+                        "job_uuid": "ed019362-8dd1-4ec2-99ed-d626c7c3a6be",
+                        "attempt": 1,
+                        "worker_pid": 2540
+                    }
+                },
+                {
+                    "notification_id": 4,
+                    "gap_ms": -173.337,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "e2ed3864-74d4-447e-a364-d2b6ff852118",
+                        "attempt": 1,
+                        "worker_pid": 2539
+                    },
+                    "second": {
+                        "job_uuid": "740cb914-8649-48cf-9b97-424daca463fb",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    }
+                },
+                {
+                    "notification_id": 4,
+                    "gap_ms": -110.982,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "740cb914-8649-48cf-9b97-424daca463fb",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    },
+                    "second": {
+                        "job_uuid": "073b9f2e-2ab2-4bda-b682-edffb75064b1",
+                        "attempt": 1,
+                        "worker_pid": 2538
+                    }
+                },
+                {
+                    "notification_id": 5,
+                    "gap_ms": -158.954,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "a0f7aafe-8359-4d8e-9337-f10ab4044277",
+                        "attempt": 1,
+                        "worker_pid": 2540
+                    },
+                    "second": {
+                        "job_uuid": "549e1204-468e-40bc-b0cf-ba545457deb8",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    }
+                },
+                {
+                    "notification_id": 5,
+                    "gap_ms": -133.643,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "549e1204-468e-40bc-b0cf-ba545457deb8",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    },
+                    "second": {
+                        "job_uuid": "a1652568-81f5-44ca-91e3-eb3302e4c0d0",
+                        "attempt": 1,
+                        "worker_pid": 2539
+                    }
+                },
+                {
+                    "notification_id": 6,
+                    "gap_ms": -80.18,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "e305c4cd-3184-4a5d-882f-1b3e5aaa87d9",
+                        "attempt": 1,
+                        "worker_pid": 2538
+                    },
+                    "second": {
+                        "job_uuid": "ad2d1d71-8002-42ad-822e-6955081e2641",
+                        "attempt": 1,
+                        "worker_pid": 2540
+                    }
+                },
+                {
+                    "notification_id": 6,
+                    "gap_ms": -158.334,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "ad2d1d71-8002-42ad-822e-6955081e2641",
+                        "attempt": 1,
+                        "worker_pid": 2540
+                    },
+                    "second": {
+                        "job_uuid": "deee59af-200e-4081-9bda-9d7b9508dad5",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    }
+                },
+                {
+                    "notification_id": 7,
+                    "gap_ms": -169.863,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "c1052da4-bf28-4003-9fb0-855e3b46795a",
+                        "attempt": 1,
+                        "worker_pid": 2539
+                    },
+                    "second": {
+                        "job_uuid": "335fb797-5479-4161-8263-0ccb3cf62b4b",
+                        "attempt": 1,
+                        "worker_pid": 2538
+                    }
+                },
+                {
+                    "notification_id": 7,
+                    "gap_ms": -201.128,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "335fb797-5479-4161-8263-0ccb3cf62b4b",
+                        "attempt": 1,
+                        "worker_pid": 2538
+                    },
+                    "second": {
+                        "job_uuid": "9ee4f724-05fe-46e9-b744-68907d380b9c",
+                        "attempt": 1,
+                        "worker_pid": 2540
+                    }
+                },
+                {
+                    "notification_id": 8,
+                    "gap_ms": -159.624,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "e9d942df-773a-45d8-a30a-047888886ae7",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    },
+                    "second": {
+                        "job_uuid": "fc2ea022-8f0d-4543-ae8f-5c308d3ab5b5",
+                        "attempt": 1,
+                        "worker_pid": 2539
+                    }
+                },
+                {
+                    "notification_id": 8,
+                    "gap_ms": -147.687,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "fc2ea022-8f0d-4543-ae8f-5c308d3ab5b5",
+                        "attempt": 1,
+                        "worker_pid": 2539
+                    },
+                    "second": {
+                        "job_uuid": "9bf86298-b43d-4532-8ad4-38d200c5535f",
+                        "attempt": 1,
+                        "worker_pid": 2540
+                    }
+                },
+                {
+                    "notification_id": 9,
+                    "gap_ms": -170.546,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "ea99065f-80d9-47b2-b9ca-eb39e3d82357",
+                        "attempt": 1,
+                        "worker_pid": 2538
+                    },
+                    "second": {
+                        "job_uuid": "fcd632fd-c417-4116-8f0c-daea4c084e43",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    }
+                },
+                {
+                    "notification_id": 9,
+                    "gap_ms": -79.94,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "fcd632fd-c417-4116-8f0c-daea4c084e43",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    },
+                    "second": {
+                        "job_uuid": "4a25ada1-709e-450e-8a10-29c03f5b23ae",
+                        "attempt": 1,
+                        "worker_pid": 2539
+                    }
+                },
+                {
+                    "notification_id": 10,
+                    "gap_ms": -177.754,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "ba54e272-00c4-4ad8-b768-ecdfe3e027ee",
+                        "attempt": 1,
+                        "worker_pid": 2540
+                    },
+                    "second": {
+                        "job_uuid": "a5858130-aa17-4e1d-80fa-80fe14c78da7",
+                        "attempt": 1,
+                        "worker_pid": 2538
+                    }
+                },
+                {
+                    "notification_id": 10,
+                    "gap_ms": -238.597,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "a5858130-aa17-4e1d-80fa-80fe14c78da7",
+                        "attempt": 1,
+                        "worker_pid": 2538
+                    },
+                    "second": {
+                        "job_uuid": "1bf4f960-db8a-4ac3-9c06-778dab6aa451",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    }
+                },
+                {
+                    "notification_id": 11,
+                    "gap_ms": 10.093,
+                    "same_job": false,
+                    "same_worker": false,
+                    "first": {
+                        "job_uuid": "a8c41897-d609-4681-b683-a49860521c13",
+                        "attempt": 1,
+                        "worker_pid": 2539
+                    },
+                    "second": {
+                        "job_uuid": "e29ad1ba-7c2b-4d8e-a037-a06f1c005b4a",
+                        "attempt": 1,
+                        "worker_pid": 2541
+                    }
+                }
+            ]
+        },
+        "timing": {
+            "first_started_at": "2026-12-17 02:59:14.261289",
+            "last_finished_at": "2026-12-17 02:59:15.946381",
+            "duration_ms": 1685.092,
+            "latency_ms": {
+                "min": 100,
+                "max": 293,
+                "avg": 193.4
+            }
+        },
+        "queue": {
+            "jobs_remaining": 0,
+            "failed_jobs": 0
+        },
+        "deliveries_with_other_run_id": 0
+    },
+    "checks": [
+        {
+            "check": "Há envios com este run_id",
+            "ok": true,
+            "detail": "27 envio(s)"
+        },
+        {
+            "check": "Todos os envios usaram a estratégia esperada",
+            "ok": true,
+            "detail": "encontradas: read_then_write"
+        },
+        {
+            "check": "Nenhum envio da rodada gravado com outro run_id",
+            "ok": true,
+            "detail": "0 envio(s)"
+        },
+        {
+            "check": "Fila vazia (rodada terminou)",
+            "ok": true,
+            "detail": "0 job(s)"
+        },
+        {
+            "check": "Nenhum job falhou",
+            "ok": true,
+            "detail": "0 job(s)"
+        }
+    ],
+    "passed": true
+}

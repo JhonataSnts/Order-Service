@@ -1,0 +1,86 @@
+{
+    "report": {
+        "run_id": "006-ec2-C-adjacent-r2",
+        "database": "order_service",
+        "deliveries": {
+            "total": 200,
+            "strategies": [
+                "claim_then_send"
+            ],
+            "workers": 4
+        },
+        "notifications": {
+            "total": 200,
+            "by_status": {
+                "sent": 200
+            },
+            "with_delivery": 200,
+            "sent_without_delivery": 0
+        },
+        "duplicates": {
+            "notifications": 0,
+            "extra_sends": 0,
+            "max_sends_per_notification": 1,
+            "from_distinct_jobs": 0,
+            "from_retry_only": 0,
+            "overlapping_pairs": 0,
+            "overlapping_pairs_across_workers": 0
+        },
+        "consecutive_sends": {
+            "distinct_job_pairs": 0,
+            "distinct_job_pairs_by_gap": {
+                "overlap": 0,
+                "0-1ms": 0,
+                "1-10ms": 0,
+                "10-100ms": 0,
+                "100ms-1s": 0,
+                "1s+": 0
+            },
+            "same_job_pairs": 0,
+            "pairs": []
+        },
+        "timing": {
+            "first_started_at": "2026-12-18 03:33:04.696144",
+            "last_finished_at": "2026-12-18 03:33:19.432425",
+            "duration_ms": 14736.281,
+            "latency_ms": {
+                "min": 100,
+                "max": 297,
+                "avg": 200.6
+            }
+        },
+        "queue": {
+            "jobs_remaining": 0,
+            "failed_jobs": 0
+        },
+        "deliveries_with_other_run_id": 0
+    },
+    "checks": [
+        {
+            "check": "Há envios com este run_id",
+            "ok": true,
+            "detail": "200 envio(s)"
+        },
+        {
+            "check": "Todos os envios usaram a estratégia esperada",
+            "ok": true,
+            "detail": "encontradas: claim_then_send"
+        },
+        {
+            "check": "Nenhum envio da rodada gravado com outro run_id",
+            "ok": true,
+            "detail": "0 envio(s)"
+        },
+        {
+            "check": "Fila vazia (rodada terminou)",
+            "ok": true,
+            "detail": "0 job(s)"
+        },
+        {
+            "check": "Nenhum job falhou",
+            "ok": true,
+            "detail": "0 job(s)"
+        }
+    ],
+    "passed": true
+}

@@ -1,0 +1,1204 @@
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+ ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 31.89ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 44.58ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 19.76ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 12.03ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 15.22ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 10.23ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ........... 223.00ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 11.74ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ........... 158.08ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 11.71ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ........... 142.84ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 13.87ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ........... 271.01ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ............ 11.20ms DONE
+  2026-12-18 03:33:04 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 28.52ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 12.38ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 15.15ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............. 9.88ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 227.99ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.09ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.32ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 228.66ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 154.71ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 13.65ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 21.00ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 14.58ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 276.27ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 17.04ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.09ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 12.66ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 150.07ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 17.48ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.66ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 169.09ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 15.74ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.46ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 186.06ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.84ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.59ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 186.75ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 133.62ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 11.78ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 11.45ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 16.76ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 11.07ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 173.23ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.79ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 160.45ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 20.73ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 14.51ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.52ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 265.53ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 10.89ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............. 9.97ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 208.40ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ........... 293.97ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 18.61ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ............ 13.25ms DONE
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:05 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 14.30ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 11.40ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 301.18ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.26ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............. 9.98ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 229.02ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.47ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.15ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 247.72ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.65ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.01ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 293.86ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 149.11ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 12.87ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 228.31ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 13.50ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 20.93ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 17.17ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 13.41ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 155.71ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............. 9.48ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 11.53ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.50ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 171.91ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............. 9.79ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.12ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 132.20ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 298.92ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 14.02ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.77ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............. 9.73ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 282.52ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.82ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 16.89ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............. 9.80ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 231.88ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.48ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.04ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 259.15ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 10.83ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ........... 172.73ms DONE
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:06 App\Jobs\SendOrderNotification ............ 12.28ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 11.01ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.02ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 318.14ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 11.65ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.56ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 225.52ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 11.18ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.96ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 232.18ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 297.83ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 13.74ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 11.57ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 17.58ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 172.97ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 14.17ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 265.30ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 20.87ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.52ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 15.07ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.12ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 246.50ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.28ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 229.55ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 12.23ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 13.20ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 179.17ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............. 9.05ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............. 9.85ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 284.44ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.68ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 14.44ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.51ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 205.09ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............. 9.70ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 212.56ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.63ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ........... 185.77ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 21.42ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 11.08ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.59ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ............ 10.18ms DONE
+  2026-12-18 03:33:07 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 264.74ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 11.38ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 179.99ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 13.06ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............. 9.92ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 11.32ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 180.06ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.40ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.10ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 148.81ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 306.67ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.70ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 11.44ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 19.20ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 146.08ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 11.62ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 11.89ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.01ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 236.89ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 210.86ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.78ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 12.77ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.27ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.42ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 283.12ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.21ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 15.30ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 268.57ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 14.08ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.39ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 225.30ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.16ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.61ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 236.52ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 156.13ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 18.11ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.97ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 13.08ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 10.05ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 276.53ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ............ 14.14ms DONE
+  2026-12-18 03:33:08 App\Jobs\SendOrderNotification ........... 232.16ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.66ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.39ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.50ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 217.68ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.55ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 11.20ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 330.29ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 11.31ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 12.24ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 234.46ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.24ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 13.62ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 226.36ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 12.99ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.38ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 196.07ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 283.44ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 13.21ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 11.19ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 176.01ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 14.14ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 13.39ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............. 9.98ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 197.80ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.84ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 18.61ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.27ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 243.79ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.19ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 11.17ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 182.07ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 14.81ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 12.84ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 308.16ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 12.48ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 13.11ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 240.91ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 17.77ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.33ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 211.55ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ........... 171.53ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ............ 10.52ms DONE
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:09 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 12.99ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 11.38ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 10.55ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 203.91ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............. 9.86ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............. 9.73ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 152.44ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 321.96ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 15.62ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 12.34ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 12.98ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 168.71ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 320.34ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 13.79ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 12.42ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 12.19ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 13.85ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............. 9.70ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 189.78ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 10.17ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............. 9.95ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 252.12ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 225.71ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 13.03ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 12.49ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 10.04ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 11.04ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 322.25ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 10.57ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 11.07ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 283.57ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 13.60ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 221.59ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 14.11ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 11.04ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 10.15ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ........... 244.16ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 10.11ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ............ 10.36ms DONE
+  2026-12-18 03:33:10 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 185.18ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 236.63ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 17.47ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 12.48ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 16.77ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.06ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 315.22ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.08ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.34ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 316.27ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............. 9.95ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.16ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 242.11ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 320.01ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 14.29ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 11.63ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.27ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.23ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 226.41ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.71ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 12.17ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 152.78ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 11.02ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.48ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 306.01ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.15ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............. 9.94ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 220.86ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 319.14ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 11.52ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 11.56ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 16.14ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 248.41ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 13.20ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 167.13ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 17.52ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 18.39ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 17.35ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............. 9.99ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ........... 154.49ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............. 9.90ms DONE
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:11 App\Jobs\SendOrderNotification ............ 10.31ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 186.39ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.46ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.32ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 300.77ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............. 9.95ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 255.12ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.33ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 21.88ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 237.08ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 14.13ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.07ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.19ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 201.23ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.04ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.90ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 280.75ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 198.29ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 11.25ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 12.45ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 288.09ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 11.41ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.84ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 14.02ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............. 9.91ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 302.18ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.00ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 11.01ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 188.42ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 142.32ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 11.38ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 12.55ms DONE
+ ........... 266.52ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 12.87ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 13.59ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 17.24ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 11.69ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 137.10ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............. 9.59ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ............ 10.03ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ........... 240.17ms DONE
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:12 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 17.66ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.88ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 136.21ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 11.34ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 328.24ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.50ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.85ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 313.49ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.59ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.46ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.89ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 287.72ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 11.62ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.34ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 271.96ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.86ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.51ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 230.78ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 13.02ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 319.70ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 12.22ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 11.80ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.31ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 174.42ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 12.95ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 316.81ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 11.10ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.31ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 12.03ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 239.58ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 11.24ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.21ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 244.66ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............. 9.92ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............. 9.86ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ........... 211.33ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.64ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ............ 10.79ms DONE
+  2026-12-18 03:33:13 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 208.08ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 12.36ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 174.28ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 19.53ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 328.33ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 14.50ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 15.06ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 175.51ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 16.63ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 10.39ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 11.38ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 11.22ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 135.29ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 277.62ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 12.90ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 255.76ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 13.31ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 14.13ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 16.92ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 13.57ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 292.39ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 12.66ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 11.00ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............. 9.95ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 196.19ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............. 9.96ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 10.70ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 224.40ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 10.29ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 10.17ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 267.60ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 10.76ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 12.47ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 141.01ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 13.81ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 15.59ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 313.50ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 10.75ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ............ 10.25ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 264.49ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ........... 130.18ms DONE
+  2026-12-18 03:33:14 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 11.72ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 16.68ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 235.05ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 12.23ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 16.30ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 10.45ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............. 9.80ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 253.77ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 12.07ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 150.58ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 191.41ms DONE
+ ............ 13.68ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 20.78ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 13.68ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 14.91ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............. 9.73ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 276.31ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 10.38ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............. 9.58ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 192.20ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............. 9.75ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............. 9.60ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 314.82ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 246.46ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 12.76ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 11.86ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 10.67ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............. 9.76ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 163.16ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 241.27ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 10.32ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 12.61ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............. 9.78ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 182.81ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 10.24ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 17.48ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 10.14ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 276.86ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ........... 167.51ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 10.49ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 16.40ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ............ 11.06ms DONE
+  2026-12-18 03:33:15 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 300.52ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 11.64ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 14.11ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.33ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 255.60ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.17ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.03ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 302.41ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 262.22ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 15.82ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 218.73ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 12.04ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 26.47ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.60ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 17.13ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 245.61ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............. 9.92ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 13.59ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............. 9.93ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 150.07ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.85ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............. 9.65ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 304.73ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.88ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 11.10ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 226.33ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 333.74ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 11.26ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 11.18ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 13.09ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.37ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 200.94ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............. 9.98ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.35ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 247.17ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.54ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 227.53ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 11.09ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 10.01ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ............ 12.62ms DONE
+  2026-12-18 03:33:16 App\Jobs\SendOrderNotification ........... 147.65ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 15.73ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.05ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 319.09ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.30ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.18ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 245.37ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............. 9.95ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.27ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 274.84ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.32ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.73ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 266.52ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 17.26ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.73ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 290.01ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 193.79ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 12.44ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 12.09ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............. 9.58ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 11.21ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 144.95ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 222.24ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 13.56ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 14.60ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 142.30ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.82ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.39ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.32ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.85ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 138.35ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 12.25ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.04ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 302.12ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 212.49ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.77ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 12.27ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.00ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............. 9.62ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ........... 282.99ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ............ 10.69ms DONE
+  2026-12-18 03:33:17 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 12.81ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 249.77ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 12.25ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 200.79ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 13.44ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 157.79ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 13.84ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 11.32ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 18.82ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 10.24ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 253.35ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............. 9.97ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 243.40ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 13.64ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 17.17ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 10.36ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 314.72ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 10.01ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 13.58ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 312.21ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 11.53ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 11.06ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 303.20ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 10.09ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 11.67ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 299.35ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 146.66ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 13.65ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 11.48ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 15.49ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 10.44ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 279.59ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 21.68ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 11.06ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 231.82ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ........... 155.28ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 22.63ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 12.11ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ............ 17.25ms DONE
+  2026-12-18 03:33:18 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ........... 289.02ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ............ 11.42ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ............ 13.96ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ............ 10.45ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ........... 256.51ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ............ 10.20ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ............ 10.59ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ........... 129.34ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ........... 252.53ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ............ 13.81ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ................. RUNNING
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ............ 10.32ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ........... 236.11ms DONE
+  2026-12-18 03:33:19 App\Jobs\SendOrderNotification ........... 310.00ms DONE
+  2026-12-18 03:33:22 Worker STOPPED Queue empty
+  2026-12-18 03:33:22 Worker STOPPED Queue empty
+  2026-12-18 03:33:22 Worker STOPPED Queue empty
+  2026-12-18 03:33:22 Worker STOPPED Queue empty
