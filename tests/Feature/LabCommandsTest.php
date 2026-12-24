@@ -14,6 +14,7 @@ use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Str;
+use Laravel\Prompts\Prompt;
 use Tests\TestCase;
 
 class LabCommandsTest extends TestCase
@@ -176,6 +177,12 @@ class LabCommandsTest extends TestCase
     {
         $this->createNotification();
         $this->app->detectEnvironment(fn (): string => 'production');
+
+        // Fora do ambiente 'testing', o Laravel só usa a pergunta do Symfony (que o
+        // expectsConfirmation responde) no Windows. No Linux sem TTY, como no CI, o
+        // Laravel Prompts devolve o padrão sem perguntar. Força o mesmo caminho dos
+        // testes em qualquer sistema; o Prompt::flushState() do tearDown desfaz isso.
+        Prompt::fallbackWhen(true);
 
         $this->artisan('lab:reset')
             ->expectsConfirmation('Are you sure you want to run this command?', 'no')
